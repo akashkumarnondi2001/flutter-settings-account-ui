@@ -1,16 +1,40 @@
-# account_example
+# 📱 Flutter Settings & Account Profile UI
 
-A new Flutter project.
+A clean, minimalist **2-screen mobile UI** built with **Flutter** and **Dart**, showcasing modern **Settings** and **Account Profile Editing** interfaces with custom color-coded icon badges, interactive toggles, and form controls.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+### ✨ Screens & UI Components
 
-A few resources to get you started if this is your first Flutter project:
+1. **Settings Screen:**
+   * **Account Card:** Displays user avatar, display name, subtitle, and quick navigation button (`>`) to the Account editor.
+   * **Preference Controls:** Categorized rows with pastel circular icon badges for **Language**, **Notifications**, **Dark Mode** (with a live interactive `Switch`), and **Help**.
+2. **Account Profile Screen:**
+   * **Profile Photo Upload:** Centered avatar placeholder with an interactive **Upload Image** action trigger.
+   * **User Details Form:** Clean underline text fields for **Name**, **Age**, and **Email**, paired with custom circular **Gender** selection buttons (Male / Female) and a top-right save confirmation button (`✓`).
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🛠️ Tech Stack
+
+* **Framework:** Flutter (Material Design)
+* **Language:** Dart
+* **UI Widgets:** `Scaffold`, `ListView` / `Column`, `Switch`, `TextField`, custom circular `Container` icon badges, and multi-screen `Navigator` routing
+
+---
+
+### 🚀 How to Run
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd flutter-settings-account-ui
+   ```
+2. **Fetch Flutter packages:**
+   ```bash
+   flutter pub get
+   ```
+3. **Run the app on an emulator or connected device:**
+   ```bash
+   flutter run
+   ```
