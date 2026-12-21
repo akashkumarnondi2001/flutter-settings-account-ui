@@ -1,7 +1,7 @@
 # 📱 Flutter Settings & Account Profile UI
 
 A clean, minimalist **2-screen mobile UI** built with **Flutter** and **Dart**, showcasing modern **Settings** and **Account Profile Editing** interfaces with custom color-coded icon badges, interactive toggles, and form controls.
-1
+
 ---
 
 ### ✨ Screens & UI Components
