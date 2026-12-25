@@ -1,6 +1,6 @@
 import 'package:account_example/screens/account_screen.dart';
 import 'package:flutter/material.dart';
-11
+1
 void main() {
   runApp(const MyApp());
 }
